@@ -1,6 +1,6 @@
 <h1 align="center">Comandos para Windows — Linux — Mac</h1>
 
-## 📑 Índice
+## Índice
 
 - [Windows](#windows)
 - [Linux](#Linux)
@@ -227,7 +227,7 @@ find /ruta -type f -size 50M
 Si quieres buscar archivos en todo el sistema:
 sudo find / -type f -size +500M
 ```
-### Unidades comunnes:
+### Unidades comunes:
 ```bash
 c -> bytes
 k -> KB
@@ -282,31 +282,6 @@ sudo dhclient
 ```bash
 Disponible
 ```
----
-🪟
-##  Andorid
-## 📦 Para ingresar a abd (debe estar instalado en windows o linux)
-```bash
-adb shell
-```
-## 📦 Para Copiar eficientemente(Para copiar desde el celular al PC con ADB:):
-```bash
-adb pull RUTA_DEL_CELULAR RUTA_EN_PC
-ejemplo: adb pull /sdcard/Pictures/Twitter D:\TwitterBackup
-```
-## 🧩 Para Borrar eficientemente:
-```bash
-find . -type f -delete
-```
-🍎
-##  Mac
-## 💬 Mensajes
-```bash
-osascript -e 'display dialog "Proceso completado" buttons {"OK"}'
-```
----
-⚙️
-##  Otros
 ## Cambiar ip fija en Linux
 ### Con esto se puede cambiar la ip 
 ```bash
@@ -363,12 +338,52 @@ Fecha de modificación
 ls -lh /home/worm/worm_chain.log
 ```
 ---
+
+---
+🪟
+## Android
+## 📦 Para ingresar a abd (debe estar instalado en windows o linux)
+```bash
+adb shell
+```
+## 📦 Para Copiar eficientemente(Para copiar desde el celular al PC con ADB:):
+```bash
+adb pull RUTA_DEL_CELULAR RUTA_EN_PC
+ejemplo: adb pull /sdcard/Pictures/Twitter D:\TwitterBackup
+```
+## 🧩 Para Borrar eficientemente:
+```bash
+find . -type f -delete
+```
+🍎
+##  Mac
+## 💬 Mensajes
+```bash
+osascript -e 'display dialog "Proceso completado" buttons {"OK"}'
+```
+---
+⚙️
+##  Otros
 📡
 ##  Copiar por SSH
 ```bash
 scp algoritmo.sh worm@10.11.176.:/home/worm/worm
 #Para copiar file with ssh.
 scp /ruta/local/archivo usuario@IP_DESTINO:/ruta/remota/
+```
+
+### Para convertir un README en un pdf usando CODE, Instalar:
+```bash
+Abra Code
+Ve a extensiones: atajo ctr +shitf +x
+Busque: Markdown PDF
+De clic en install.
+```
+### Para convertir el README en pdf:
+```bash
+Abra el README.md
+Presionas: ctrl +shift +p
+Escribe: Markdown PDF: Export(pdf), se crea inmediatamente en la misma carpeta.
 ```
 ---
 🔐
@@ -424,7 +439,6 @@ sudo make altinstall
 ---
 🧪
 ##  Entornos virtuales
-
 ```bash
 # Windows
 gusano\Scripts\activate
@@ -479,8 +493,20 @@ Disponible
 ---
 📜
 ## Licencia
-Contenido aquí...
+
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+You are free to:
+- Share
+- Adapt
+- Redistribute
+
+Under the following terms:
+- Attribution — You must give appropriate credit.
+
+https://creativecommons.org/licenses/by/4.0/
+
 ---
 🧠
 ## Conclusión
-Contenido aquí...
+Un breve resumen de los comandos que mas se pueden y que he utilizado, realizo este readme para tener mas cerca los comandos que puedo necesitar tener a mano y recordarlos de forma rapida y sencilla.
