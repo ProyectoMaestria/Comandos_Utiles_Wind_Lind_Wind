@@ -9,6 +9,7 @@
 - [Otros](#otros)
 - [Programas](#programas)
 - [Librerias](#librerias)
+- [Programas_Gestion_Remota](#gestionremota)
 - [Licencia](#licencia)
 - [Conclusión](#conclusión)
 <h4 align="center">
@@ -17,6 +18,7 @@
 
 ---
 🪟
+
 ##  Windows
 ## 🧩 Tareas programadas (schtasks)
 ### Crear tarea
@@ -370,6 +372,11 @@ osascript -e 'display dialog "Proceso completado" buttons {"OK"}'
 scp algoritmo.sh worm@10.11.176.:/home/worm/worm
 #Para copiar file with ssh.
 scp /ruta/local/archivo usuario@IP_DESTINO:/ruta/remota/
+# Ejemplo:
+
+Comando para subir cosas al servidor Prueba
+scp C:\Users\Asus\Downloads\Maestria\Proyecto_Grado\Worm_Defender.png dico2@192.168.105.239:/home/dico2/Worm_Defender/images
+
 ```
 
 ### Para convertir un README en un pdf usando CODE, Instalar:
@@ -435,6 +442,12 @@ cd Python-3.12.3
 sudo ./configure --enable-optimizations
 sudo make -j"$(nproc)"
 sudo make altinstall
+""
+Link de ftp de python 3.12.10
+https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe
+""
+
+
 ```
 ---
 🧪
@@ -472,10 +485,26 @@ sudo install -o root -g root -m 644 microsoft.gpg /usr/share/keyrings/
 5. sudo apt update
  sudo apt install code
 ```
+
 ### Como abrir code como super: 
+
 ```bash
 sudo code --no-sandbox --user-data-dir="/root/.vscode-root"
 ```
+
+## Gestionremota
+## 🧩 
+###
+
+```bash
+Para revisar las sesiones de any desk
+sudo /usr/NX/bin/nxserver --list
+(ejemplo)
+sudo /usr/NX/bin/nxserver --terminate B3AD0D3491460EA1384EA23A47C02897
+
+sudo /usr/NX/bin/nxserver --terminate 22968C772C813F152CA73034E998047D
+```
+
 ## Librerias
 ### Librerias de desarrollo Linux --- caso cyber
 ```bash
