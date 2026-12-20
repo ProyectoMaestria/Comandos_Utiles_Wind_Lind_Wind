@@ -10,6 +10,7 @@
 - [Programas](#programas)
 - [Librerias](#librerias)
 - [Programas_Gestion_Remota](#gestionremota)
+- [Ver_Arreglar_internet](#ver_arreglar_internet)
 - [Licencia](#licencia)
 - [Conclusión](#conclusión)
 <h4 align="center">
@@ -91,10 +92,30 @@ net user
 ```bash
 net user nombre_usuario nueva_contraseña
 ```
+### 📦 COMO FORMATEAR DISCO POR DISK PART TERMINAL: 
+```bash
+diskpart
+list disk
+select disk 0
+online disk
+attributes disk clear readonly
+detail disk
+clean
+convert gpt
+create partition primary
+list partition
+select partition 1
+format fs=ntfs label="VMs" quick
+assign
+exit
+
+```
+
 ### 📦 Disponible: 
 ```bash
 Disponible
 ```
+
 ---
 🐧
 ## Linux
@@ -313,6 +334,7 @@ pgrep busca procesos directamente
 ---
 🔌
 ## Puertos y procesos
+### Para ver ejecuciones por puerto:
 ```bash
 lsof -i :8765
 kill -9 PID
@@ -407,6 +429,11 @@ sudo systemctl status ssh
 ```bash
 python3 -m venv prueba
 ```
+## Or
+```bash
+py -3.12 -m http.server 8080
+```
+
 ---
 ## Levantar servidor sencillo python
 ```bash
@@ -505,6 +532,21 @@ sudo /usr/NX/bin/nxserver --terminate B3AD0D3491460EA1384EA23A47C02897
 sudo /usr/NX/bin/nxserver --terminate 22968C772C813F152CA73034E998047D
 ```
 
+## Ver_arreglar_internet
+## 🧩 
+### son comandos para revisar y arreglar la conexión a internet.
+
+```bash
+
+nslookup google.com   => Comprueba si tu computadora puede "traducir" nombres de páginas a direcciones.
+
+ipconfig /release	  => Suelta la dirección que el router le dio a tu computadora.
+
+ipconfig /renew       => Le pide al router una dirección nueva.
+
+```
+
+
 ## Librerias
 ### Librerias de desarrollo Linux --- caso cyber
 ```bash
@@ -539,3 +581,5 @@ https://creativecommons.org/licenses/by/4.0/
 🧠
 ## Conclusión
 Un breve resumen de los comandos que mas se pueden y que he utilizado, realizo este readme para tener mas cerca los comandos que puedo necesitar tener a mano y recordarlos de forma rapida y sencilla.
+
+
